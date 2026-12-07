@@ -1,0 +1,11 @@
+PassengerId,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+1001,1,"Smith, John",male,35,0,0,PC 12345,100.5,C85,C
+1002,3,"Brown, Emily",female,22,1,0,STON/O 45678,15.2,,S
+1003,2,"Wilson, Robert",male,45,0,1,113501,26,E46,S
+1004,3,"Taylor, Anna",female,28,2,1,A/5 67890,12.75,,Q
+1005,1,"Johnson, William",male,60,0,0,19950,75,B20,C
+1006,2,"Davis, Sarah",female,31,0,2,C.A. 1234,35.5,D10,S
+1007,3,"Miller, James",male,19,1,0,347082,8.05,,S
+1008,1,"Anderson, Maria",female,42,1,1,PC 98765,90,C123,C
+1009,3,"Thomas, Daniel",male,50,0,0,111111,14.5,,Q
+1010,2,"Moore, Elizabeth",female,25,0,1,W./C. 54321,30.25,E25,S
